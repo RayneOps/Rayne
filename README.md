@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Abubakar Usman Damilare: personal portfolio
 
 The personal website of Abubakar Usman Damilare (RayneOps). It presents verified work, products, experience, education, leadership, recognition and community service.
@@ -77,3 +78,6 @@ Superseded routes (`/projects`, `/ventures`, `/initiatives`, `/awards`, `/certif
 ## Status
 
 Nothing is committed, pushed or deployed. See `PRELAUNCH_AUDIT.md` for what is verified, what is awaiting evidence, and what is a draft.
+=======
+# usmanme1703.github.io
+>>>>>>> origin/main
