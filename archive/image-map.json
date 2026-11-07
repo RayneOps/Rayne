@@ -1,0 +1,350 @@
+[
+  {
+    "oldName": "usman.jpg",
+    "newPath": "/images/profile/usman-portrait.webp",
+    "original": [
+      1792,
+      2400
+    ],
+    "display": [
+      1600,
+      2143
+    ]
+  },
+  {
+    "oldName": "derby.JPG",
+    "newPath": "/images/projects/derby-car-cad-render.webp",
+    "original": [
+      686,
+      466
+    ],
+    "display": [
+      686,
+      466
+    ]
+  },
+  {
+    "oldName": "embeded.png",
+    "newPath": "/images/projects/perimeter-alarm-simulation.webp",
+    "original": [
+      1919,
+      1017
+    ],
+    "display": [
+      1400,
+      742
+    ]
+  },
+  {
+    "oldName": "interact.jpeg",
+    "newPath": "/images/community/rotary-interact-volunteering.webp",
+    "original": [
+      735,
+      772
+    ],
+    "display": [
+      735,
+      772
+    ]
+  },
+  {
+    "oldName": "rotary.jpeg",
+    "newPath": "/images/community/rotary-club-service.webp",
+    "original": [
+      846,
+      717
+    ],
+    "display": [
+      846,
+      717
+    ]
+  },
+  {
+    "oldName": "red.jpg",
+    "newPath": "/images/community/nigerian-red-cross-activity.webp",
+    "original": [
+      539,
+      563
+    ],
+    "display": [
+      539,
+      563
+    ]
+  },
+  {
+    "oldName": "warif.JPG",
+    "newPath": "/images/community/warif-men-as-allies.webp",
+    "original": [
+      1396,
+      1094
+    ],
+    "display": [
+      1396,
+      1094
+    ]
+  },
+  {
+    "oldName": "cross.jpg",
+    "newPath": "/images/certificates/nigerian-red-cross-youth-leadership.webp",
+    "original": [
+      2064,
+      3008
+    ],
+    "display": [
+      1400,
+      2040
+    ]
+  },
+  {
+    "oldName": "yela.jpg",
+    "newPath": "/images/certificates/yela-youth-entrepreneurship-academy.webp",
+    "original": [
+      1984,
+      2876
+    ],
+    "display": [
+      1400,
+      966
+    ]
+  },
+  {
+    "oldName": "iet.jpg",
+    "newPath": "/images/certificates/iet-student-leadership-seminar.webp",
+    "original": [
+      2104,
+      2960
+    ],
+    "display": [
+      1400,
+      995
+    ]
+  },
+  {
+    "oldName": "kings.jpg",
+    "newPath": "/images/certificates/lagos-dsva-positive-masculinity.webp",
+    "original": [
+      3016,
+      2076
+    ],
+    "display": [
+      1400,
+      964
+    ]
+  },
+  {
+    "oldName": "mathswork.png",
+    "newPath": "/images/certificates/matlab-onramp.webp",
+    "original": [
+      1059,
+      749
+    ],
+    "display": [
+      1059,
+      749
+    ]
+  },
+  {
+    "oldName": "ceap.png",
+    "newPath": "/images/certificates/cybernovr-cybersecurity-education.webp",
+    "original": [
+      2000,
+      1414
+    ],
+    "display": [
+      1400,
+      990
+    ]
+  },
+  {
+    "oldName": "robotics.png",
+    "newPath": "/images/certificates/leeds-how-to-get-into-robotics.webp",
+    "original": [
+      982,
+      759
+    ],
+    "display": [
+      982,
+      759
+    ]
+  },
+  {
+    "oldName": "smart.png",
+    "newPath": "/images/certificates/microsoft-work-smarter-with-excel.webp",
+    "original": [
+      826,
+      638
+    ],
+    "display": [
+      826,
+      638
+    ]
+  },
+  {
+    "oldName": "more.png",
+    "newPath": "/images/certificates/google-sheets-doing-more-with-sheets.webp",
+    "original": [
+      1000,
+      779
+    ],
+    "display": [
+      1000,
+      779
+    ]
+  },
+  {
+    "oldName": "chart.png",
+    "newPath": "/images/certificates/google-sheets-charts-and-dashboards.webp",
+    "original": [
+      1087,
+      843
+    ],
+    "display": [
+      1087,
+      843
+    ]
+  },
+  {
+    "oldName": "sheet.png",
+    "newPath": "/images/certificates/google-sheets-foundation.webp",
+    "original": [
+      1006,
+      774
+    ],
+    "display": [
+      1006,
+      774
+    ]
+  },
+  {
+    "oldName": "mindset.png",
+    "newPath": "/images/certificates/hp-life-social-entrepreneurship.webp",
+    "original": [
+      1124,
+      796
+    ],
+    "display": [
+      1124,
+      796
+    ]
+  },
+  {
+    "oldName": "social.png",
+    "newPath": "/images/certificates/hp-life-digital-business-skills.webp",
+    "original": [
+      1122,
+      788
+    ],
+    "display": [
+      1122,
+      788
+    ]
+  },
+  {
+    "oldName": "digital.png",
+    "newPath": "/images/certificates/hp-life-circular-economy.webp",
+    "original": [
+      1108,
+      783
+    ],
+    "display": [
+      1108,
+      783
+    ]
+  },
+  {
+    "oldName": "economy.png",
+    "newPath": "/images/certificates/hp-life-small-business.webp",
+    "original": [
+      1103,
+      776
+    ],
+    "display": [
+      1103,
+      776
+    ]
+  },
+  {
+    "oldName": "business.png",
+    "newPath": "/images/certificates/hp-life-success-mindset.webp",
+    "original": [
+      1184,
+      836
+    ],
+    "display": [
+      1184,
+      836
+    ]
+  },
+  {
+    "oldName": "finance.png",
+    "newPath": "/images/certificates/unicef-financial-risks-and-goals.webp",
+    "original": [
+      720,
+      504
+    ],
+    "display": [
+      720,
+      504
+    ]
+  },
+  {
+    "oldName": "365.png",
+    "newPath": "/images/certificates/microsoft-getting-started-ms365.webp",
+    "original": [
+      720,
+      540
+    ],
+    "display": [
+      720,
+      540
+    ]
+  },
+  {
+    "oldName": "plan.png",
+    "newPath": "/images/certificates/microsoft-creating-a-business-plan.webp",
+    "original": [
+      720,
+      540
+    ],
+    "display": [
+      720,
+      540
+    ]
+  },
+  {
+    "oldName": "creativity.png",
+    "newPath": "/images/certificates/microsoft-unleash-creativity.webp",
+    "original": [
+      720,
+      540
+    ],
+    "display": [
+      720,
+      540
+    ]
+  },
+  {
+    "oldName": "computers.png",
+    "newPath": "/images/certificates/microsoft-working-with-computers.webp",
+    "original": [
+      720,
+      540
+    ],
+    "display": [
+      720,
+      540
+    ]
+  },
+  {
+    "oldName": "online.png",
+    "newPath": "/images/certificates/microsoft-collaborating-online.webp",
+    "original": [
+      720,
+      540
+    ],
+    "display": [
+      720,
+      540
+    ]
+  }
+]

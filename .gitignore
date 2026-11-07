@@ -1,0 +1,20 @@
+node_modules
+.next/
+out/
+test-results/
+playwright-report/
+coverage/
+*.tsbuildinfo
+.env
+.env.*
+!.env.example
+
+# Withheld: group photographs of identifiable people, not yet cleared for publication
+archive/originals/interact.jpeg
+archive/originals/rotary.jpeg
+archive/originals/red.jpg
+archive/originals/warif.JPG
+public/images/community/rotary-interact-volunteering.webp
+public/images/community/rotary-club-service.webp
+public/images/community/nigerian-red-cross-activity.webp
+public/images/community/warif-men-as-allies.webp

@@ -1,0 +1,155 @@
+@import "tailwindcss";
+
+/*
+ * Design tokens. Foundation: the RayneOps brand palette (BRAND_GUIDELINES.md).
+ * Personal variation: the page background is slightly warmer and the cobalt
+ * accent is paired with an indigo highlight for personal headings.
+ */
+@theme {
+  --color-obsidian: #0b1020;
+  --color-glacier: #f6f8fc;
+  --color-cobalt: #2563eb;
+  --color-cobalt-light: #6c9bff;
+  --color-teal: #23c8b5;
+  --color-slate-muted: #8794ab;
+
+  --font-display: var(--font-space-grotesk), ui-sans-serif, system-ui, sans-serif;
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+
+  --radius-sm: 0.5rem;
+  --radius-md: 0.75rem;
+  --radius-lg: 1rem;
+  --radius-xl: 1.375rem;
+  --radius-2xl: 1.75rem;
+
+  --shadow-sm: 0 1px 2px rgb(11 16 32 / 0.06);
+  --shadow-md: 0 8px 24px -8px rgb(11 16 32 / 0.12);
+  --shadow-window: 0 30px 60px -20px rgb(11 16 32 / 0.22), 0 0 0 1px rgb(11 16 32 / 0.06);
+}
+
+/* Semantic tokens for light (default) and dark sections. */
+:root {
+  --bg: #f6f8fc;
+  --surface: #ffffff;
+  --fg: #0b1020;
+  --fg-muted: #4a5670;
+  --fg-subtle: #5e6b85;
+  --accent: #2563eb;
+  --accent-strong: #1d4fd0;
+  --border: rgb(11 16 32 / 0.08);
+  --border-strong: rgb(11 16 32 / 0.16);
+  --focus: #2563eb;
+  color-scheme: light;
+}
+
+.theme-obsidian {
+  --bg: #0b1020;
+  --surface: #111830;
+  --fg: #f6f8fc;
+  --fg-muted: #8794ab;
+  --fg-subtle: #7a89a3;
+  --accent: #6c9bff;
+  --accent-strong: #9ab8ff;
+  --border: rgb(246 248 252 / 0.09);
+  --border-strong: rgb(246 248 252 / 0.18);
+  --focus: #6c9bff;
+  color-scheme: dark;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--color-glacier);
+  color: var(--color-obsidian);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+h1,
+h2,
+h3,
+h4 {
+  font-family: var(--font-display);
+  text-wrap: balance;
+  letter-spacing: -0.02em;
+}
+
+p {
+  text-wrap: pretty;
+}
+
+/* Links inside running text must be distinguishable without relying on colour alone. */
+main p a,
+main li a,
+main blockquote a,
+footer p a,
+footer li a {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+:focus-visible {
+  outline: 2px solid var(--focus);
+  outline-offset: 3px;
+  border-radius: 4px;
+}
+
+.skip-link {
+  position: absolute;
+  left: 1rem;
+  top: -4rem;
+  z-index: 100;
+  background: var(--color-obsidian);
+  color: #fff;
+  padding: 0.5rem 1rem;
+  border-radius: var(--radius-md);
+  transition: top 150ms ease;
+}
+.skip-link:focus {
+  top: 1rem;
+}
+
+/* Layered application-window surface used for forms and product panels. */
+.app-window {
+  background: var(--surface);
+  border-radius: var(--radius-2xl);
+  box-shadow: var(--shadow-window);
+  border: 1px solid var(--border);
+}
+
+.glass {
+  background: rgb(255 255 255 / 0.7);
+  -webkit-backdrop-filter: blur(16px);
+  backdrop-filter: blur(16px);
+}
+
+@keyframes rise-in {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.rise-in {
+  animation: rise-in 600ms cubic-bezier(0.2, 0.7, 0.2, 1) both;
+}
+
+/* Respect reduced-motion preferences across the whole site. */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
